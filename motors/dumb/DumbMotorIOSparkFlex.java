@@ -23,9 +23,9 @@ public class DumbMotorIOSparkFlex implements DumbMotorIO {
   private final Debouncer connectedDebouncer = new Debouncer(0.5);
 
   /**
-   * Constructor to configure the TalonFX motor controller
+   * Constructor to configure the SparkFlex motor controller
    *
-   * @param canID The CAN ID of the TalonFX motor controller
+   * @param canID The CAN ID of the SparkFlex motor controller
    * @param config The configuration settings for the motor
    * @param type The type of motor being controlled
    */
