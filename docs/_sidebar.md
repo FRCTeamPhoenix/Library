@@ -1,10 +1,8 @@
-- Introduction
-    - [Home](README.md)
+- Home
+    - [Introduction](README.md)
 - AdvantageKit
     - [Intro to AdvantageKit](akit/intro.md)
-    - [Theory](akit/theory.md)
-    - [Inputs](akit/inputs.md)
-    - [Outputs](akit/outputs.md)
-    - [Making a Subsystem](akit/subsystem.md)
+    - [IO Interfaces](akit/io.md)
+    - [Annotations](akit/annotations.md)
 
 
