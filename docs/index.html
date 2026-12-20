@@ -1,20 +1,46 @@
 <!doctype html>
 <html>
-  <head>
+
+<head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
     <!-- Core Theme -->
     <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@5/dist/themes/core.min.css">
-  </head>
-  <body class="loading">
+    <style>
+        :root {
+            --color-bg: #121212;
+            --color-text: #e4e4e7;
+            --theme-color: #f97316;
+        }
+
+        /* Ensures bold headings and strong text stay bright on dark backgrounds */
+        strong,
+        .markdown-section :where(h1, h2, h3, h4, h5, h6),
+        .sidebar .app-name {
+            color: #ffffff;
+        }
+
+        /* Dark-mode friendly code block syntax colors */
+        :root {
+            --codeblock-bg: #1e1e22;
+            --codeblock-comment: #71717a;
+            --codeblock-keyword: #fb923c;
+            --codeblock-function: #60a5fa;
+            --codeblock-selector: #4ade80;
+            --codeblock-tag: #f472b6;
+        }
+    </style>
+</head>
+
+<body class="loading">
     <div id="app"></div>
 
     <!-- Configuration -->
     <script>
-    window.$docsify = {
-        loadSidebar: true,
-    };
+        window.$docsify = {
+            loadSidebar: true,
+        };
     </script>
 
     <!-- Docsify.js -->
@@ -22,5 +48,6 @@
 
     <!-- Plugins (optional) -->
     <script src="//cdn.jsdelivr.net/npm/docsify@5/dist/plugins/search.min.js"></script>
-  </body>
+</body>
+
 </html>
