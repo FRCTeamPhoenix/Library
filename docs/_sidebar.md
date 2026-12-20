@@ -6,5 +6,3 @@
     - [Inputs](akit/inputs.md)
     - [Outputs](akit/outputs.md)
     - [Making a Subsystem](akit/subsystem.md)
-
-
