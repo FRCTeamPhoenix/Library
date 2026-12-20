@@ -4,7 +4,7 @@ Taken from [Recording Inputs/IO interfaces](https://docs.advantagekit.org/data-f
 
 By necessity, any interaction with external hardware must be isolated such that all input data is logged and can be replayed in the simulator where that hardware is not present. Most hardware interaction occurs in subsystem classes (read [this section](./dashboard-inputs) for information on using NetworkTables as an input). Traditionally, a subsystem has three main components:
 
-![Diagram of traditional subsystem](img/diag1.png)
+![Diagram of traditional subsystem](io/diag1.png)
 
 - The **public interface** consists of methods used by the rest of the robot code to control the subsystem.
 
@@ -14,7 +14,7 @@ By necessity, any interaction with external hardware must be isolated such that 
 
 Data logging of inputs should occur between the control logic and hardware interface - this ensures that any control logic can be replayed in the simulator. We suggest restructuring the subsystem such that hardware interfacing occurs in a separate object (we call this the "IO" layer). The IO layer includes an interface defining all methods used for interacting with the hardware along with one or more implementations that make use of vendor libraries to carry out commands and read data.
 
-![Diagram of restructured subsystem](img/diag2.png)
+![Diagram of restructured subsystem](io/diag2.png)
 
 Outputs (setting voltage, setpoint, PID constants, etc.) make use of simple methods for each command. Input data is more controlled such that it can be logged and replayed. Each IO interface defines a class with public attributes for all input data, along with methods for saving and replaying that data from a log (`toLog` and `fromLog`). We recommend using the `@AutoLog` annotation to generate these methods automatically.
 
