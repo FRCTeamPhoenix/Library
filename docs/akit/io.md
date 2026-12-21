@@ -1,4 +1,4 @@
-Taken from [Recording Inputs/IO interfaces](https://docs.advantagekit.org/data-flow/recording-inputs/annotation-logging)
+Taken from [Recording Inputs/IO interfaces](https://docs.advantagekit.org/data-flow/recording-inputs/io-interfaces)
 
 # IO Interfaces
 
@@ -47,7 +47,3 @@ public RobotContainer() {
     }
 }
 ```
-
-:::tip
-We suggest the use of an IO layer to minimize the chance of interacting with hardware that doesn't exist. However, any structure will work where all input data flows through an inputs object implementing `LoggableInputs` and the two methods `fromLog` and `toLog`. Feel free to make use of whatever structure best fits your own requirements.
-:::
